@@ -7709,6 +7709,8 @@ function initializeFrameButtons() {
     // Select another frame button
     document.getElementById('selectAnotherFrame').addEventListener('click', function() {
         closeFrameSelection();
+
+        document.querySelector('.scaling-wrapper').style.display = 'block';
     });
 }
 
@@ -7896,7 +7898,8 @@ function closeFrameSelection() {
     document.getElementById('frameSelectionPage').style.display = 'none';
     document.body.style.overflow = 'auto';
 
-
+ // Add this line to show homepage again
+    document.querySelector('.scaling-wrapper').style.display = 'block';
 
       const horizontalSection = document.getElementById('horizontalScrollContainer');
     if (horizontalSection) {
